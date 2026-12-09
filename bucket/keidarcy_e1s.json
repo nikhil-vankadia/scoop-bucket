@@ -5,7 +5,7 @@
 	"license": "Apache-2.0",
 	"architecture": {
 		"64bit": {
-			"url": "https://github.com/keidarcy/e1s/releases/download/v$version/e1s_2.1.0_windows_amd64.tar.gz",
+			"url": "https://github.com/keidarcy/e1s/releases/download/v2.1.0/e1s_2.1.0_windows_amd64.tar.gz",
 			"hash": "710bce9d37cf71a7f3a5b3d18e6174d8b4ce5c93cd44a15fae09722bfb2512c8"
 		}
 	},
